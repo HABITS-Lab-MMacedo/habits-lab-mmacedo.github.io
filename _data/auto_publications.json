@@ -1,7 +1,7 @@
 {
  "source": "OpenAlex",
  "profile": "https://openalex.org/A5009239429",
- "updated": "2026-11-18",
+ "updated": "2026-11-23",
  "items": [
   {
    "title": "Digital Echoes of Inequality in the Sentiment of American Cities: tract-level sentiment data and analysis code",
@@ -37,7 +37,7 @@
    "year": 2026,
    "type": "journal",
    "url": "https://doi.org/10.1038/s44260-026-00089-9",
-   "citations": 1
+   "citations": 2
   },
   {
    "title": "A Multidimensional Analysis of Swarm Dynamics in a Reinforcement Learning-Based Metaheuristic",
@@ -73,7 +73,7 @@
    "year": 2024,
    "type": "conference",
    "url": "https://doi.org/10.1109/la-cci62337.2024.10814774",
-   "citations": 1
+   "citations": 2
   },
   {
    "title": "Volitive Grey Wolf Optimizer",
@@ -109,7 +109,7 @@
    "year": 2023,
    "type": "conference",
    "url": "https://doi.org/10.1109/la-cci58595.2023.10409350",
-   "citations": 3
+   "citations": 4
   },
   {
    "title": "Applying Reinforcement Learning for Multiple Functions in Swarm Intelligence",
@@ -136,7 +136,7 @@
    "year": 2023,
    "type": "conference",
    "url": "https://doi.org/10.1007/978-3-031-36625-3_4",
-   "citations": 2
+   "citations": 3
   },
   {
    "title": "Academic Mobility as a Driver of Productivity: A Gender-centric Approach",
@@ -199,7 +199,7 @@
    "year": 2021,
    "type": "journal",
    "url": "https://doi.org/10.1016/j.asoc.2021.107533",
-   "citations": 41
+   "citations": 42
   },
   {
    "title": "REACHING TO THE TOP: THE GENDER EFFECT IN HIGHLY-RANKED ACADEMICS IN COMPUTER SCIENCE",
@@ -208,7 +208,7 @@
    "year": 2021,
    "type": "journal",
    "url": "https://doi.org/10.1142/s0219525921500089",
-   "citations": 4
+   "citations": 5
   },
   {
    "title": "Overview on Binary Optimization Using Swarm-Inspired Algorithms",
@@ -217,7 +217,7 @@
    "year": 2021,
    "type": "journal",
    "url": "https://doi.org/10.1109/access.2021.3124710",
-   "citations": 28
+   "citations": 30
   },
   {
    "title": "Selection of Temporal Lags for Predicting Riverflow Series from Hydroelectric Plants Using Variable Selection Methods",
@@ -235,7 +235,7 @@
    "year": 2020,
    "type": "journal",
    "url": "https://doi.org/10.1007/s41109-020-00260-8",
-   "citations": 34
+   "citations": 35
   },
   {
    "title": "Simplified binary cat swarm optimization",
@@ -280,7 +280,7 @@
    "year": 2019,
    "type": "conference",
    "url": "https://doi.org/10.1109/cec.2019.8789898",
-   "citations": 10
+   "citations": 11
   },
   {
    "title": "SBFSS: Simplified Binary Fish School Search",
@@ -298,7 +298,7 @@
    "year": 2019,
    "type": "journal",
    "url": "https://doi.org/10.1016/j.engappai.2019.04.007",
-   "citations": 85
+   "citations": 87
   },
   {
    "title": "A novel binary artificial bee colony algorithm",
@@ -308,15 +308,6 @@
    "type": "journal",
    "url": "https://doi.org/10.1016/j.future.2019.03.032",
    "citations": 67
-  },
-  {
-   "title": "Unveiling Swarm Intelligence with Network Science - the Metaphor Explained.",
-   "authors": "Marcos Oliveira, Diego Pinheiro, Mariana Macedo, Carmelo J. A. Bastos-Filho, Ronaldo Parente de Menezes",
-   "venue": "arXiv (Cornell University)",
-   "year": 2018,
-   "type": "preprint",
-   "url": "https://arxiv.org/pdf/1811.03539v1",
-   "citations": 2
   },
   {
    "title": "Boolean Binary Cat Swarm Optimization Algorithm",
@@ -379,7 +370,7 @@
    "year": 2017,
    "type": "conference",
    "url": "https://doi.org/10.1109/la-cci.2017.8285712",
-   "citations": 18
+   "citations": 17
   },
   {
    "title": "Application of PSO-based clustering algorithms on educational databases",
