@@ -1,7 +1,7 @@
 {
  "source": "OpenAlex",
  "profile": "https://openalex.org/A5009239429",
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "items": [
   {
    "title": "Digital Echoes of Inequality in the Sentiment of American Cities: tract-level sentiment data and analysis code",
@@ -31,6 +31,15 @@
    "citations": 0
   },
   {
+   "title": "The hierarchical organization of urban social overlap: How shared social spaces diverge from physical mobility",
+   "authors": "Bibandhan Poudyal, Mariana Macedo, Ronaldo Menezes, Gourab Ghoshal",
+   "venue": "arXiv",
+   "year": 2026,
+   "type": "preprint",
+   "url": "https://doi.org/10.48550/arxiv.2609.12888",
+   "citations": 0
+  },
+  {
    "title": "The parenthood effect in urban mobility",
    "authors": "Mariana Macedo, Ronaldo Parente de Menezes, Alessio Cardillo",
    "venue": "npj Complexity",
@@ -55,7 +64,7 @@
    "year": 2026,
    "type": "journal",
    "url": "https://doi.org/10.1007/s10489-025-06988-z",
-   "citations": 16
+   "citations": 17
   },
   {
    "title": "A Simplified Fish School Search Algorithm for Continuous Single-Objective Optimization",
@@ -127,7 +136,7 @@
    "year": 2023,
    "type": "data",
    "url": "https://doi.org/10.7910/dvn/8e0ea4",
-   "citations": 2
+   "citations": 3
   },
   {
    "title": "Integrating Reinforcement Learning and Optimization Task: Evaluating an Agent to Dynamically Select PSO Communication Topology",
@@ -172,7 +181,7 @@
    "year": 2022,
    "type": "journal",
    "url": "https://doi.org/10.1371/journal.pone.0260874",
-   "citations": 56
+   "citations": 57
   },
   {
    "title": "Fish School Search",
@@ -181,7 +190,7 @@
    "year": 2021,
    "type": "book",
    "url": "https://doi.org/10.1201/9781003162841-3",
-   "citations": 3
+   "citations": 2
   },
   {
    "title": "Fishing for interactions: a network science approach to modeling fish school search",
@@ -217,7 +226,7 @@
    "year": 2021,
    "type": "journal",
    "url": "https://doi.org/10.1109/access.2021.3124710",
-   "citations": 30
+   "citations": 31
   },
   {
    "title": "Selection of Temporal Lags for Predicting Riverflow Series from Hydroelectric Plants Using Variable Selection Methods",
@@ -244,7 +253,7 @@
    "year": 2020,
    "type": "journal",
    "url": "https://doi.org/10.3233/ica-200618",
-   "citations": 43
+   "citations": 44
   },
   {
    "title": "Gender Patterns of Human Mobility in Colombia: Reexamining Ravenstein’s Laws of Migration",
@@ -298,7 +307,7 @@
    "year": 2019,
    "type": "journal",
    "url": "https://doi.org/10.1016/j.engappai.2019.04.007",
-   "citations": 87
+   "citations": 89
   },
   {
    "title": "A novel binary artificial bee colony algorithm",
@@ -307,7 +316,7 @@
    "year": 2019,
    "type": "journal",
    "url": "https://doi.org/10.1016/j.future.2019.03.032",
-   "citations": 67
+   "citations": 68
   },
   {
    "title": "Boolean Binary Cat Swarm Optimization Algorithm",
@@ -316,7 +325,7 @@
    "year": 2018,
    "type": "conference",
    "url": "https://doi.org/10.1109/la-cci.2018.8625226",
-   "citations": 16
+   "citations": 17
   },
   {
    "title": "Hyper-Heuristics Using Genetic Programming to Time Series Forecasting",
@@ -352,7 +361,7 @@
    "year": 2018,
    "type": "conference",
    "url": "https://aaai.org/ocs/index.php/FLAIRS/FLAIRS18/paper/view/17672",
-   "citations": 2
+   "citations": 1
   },
   {
    "title": "Multi-Objective Binary Fish School Search",
