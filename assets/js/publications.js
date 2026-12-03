@@ -28,6 +28,7 @@
   var input = document.getElementById('pub-search');
   var empty = document.getElementById('pub-empty');
   var type = 'all';
+  var coauthor = ''; // set by the co-author network (coauthors.js)
 
   function apply() {
     var q = (input.value || '').toLowerCase().trim();
@@ -35,7 +36,8 @@
     wrap.querySelectorAll('.pub-year').forEach(function (sec) {
       var any = false;
       sec.querySelectorAll('.pub').forEach(function (p) {
-        var ok = (type === 'all' || p.dataset.type === type) && (!q || p.textContent.toLowerCase().indexOf(q) >= 0);
+        var ok = (type === 'all' || p.dataset.type === type) && (!q || p.textContent.toLowerCase().indexOf(q) >= 0) &&
+                 (!coauthor || (p.dataset.coauthors || '').indexOf('|' + coauthor + '|') >= 0);
         p.hidden = !ok; if (ok) { any = true; shown++; }
       });
       sec.hidden = !any;
@@ -43,6 +45,7 @@
     empty.hidden = shown > 0;
   }
   input.addEventListener('input', apply);
+  document.addEventListener('pubs:coauthor', function (e) { coauthor = e.detail || ''; apply(); });
   document.querySelectorAll('.chip[data-type]').forEach(function (b) {
     b.addEventListener('click', function () {
       type = b.dataset.type;

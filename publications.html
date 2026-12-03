@@ -5,8 +5,10 @@ slug: publications
 permalink: /publications/
 kicker: Output
 intro: Papers, preprints and theses from the lab. Lab members are highlighted.
+ego: Mariana Macedo   # centre of the co-author network
 scripts:
   - /assets/js/publications.js
+  - /assets/js/coauthors.js
 ---
 {% assign auto = site.data.auto_publications %}
 {% assign pubs = site.data.publications %}
@@ -14,6 +16,32 @@ scripts:
 
 {% assign type_order = "journal,conference,preprint,book,data" | split: "," %}
 {% assign type_label = "Journal,Conference,Preprint,Book,Data" | split: "," %}
+<section class="coauthors" id="coauthors" data-ego="{{ page.ego }}" aria-labelledby="coauthors-title" hidden>
+  <div class="coauthors-head">
+    <h2 id="coauthors-title">Co-author network</h2>
+    <p class="coauthors-summary" id="coauthor-summary"></p>
+  </div>
+  <div class="coauthors-grid">
+    <figure class="net-figure">
+      <svg id="coauthor-svg" class="net" role="img" aria-label="Ego network of {{ page.ego }} and co-authors"></svg>
+      <div class="coauthor-tip" id="coauthor-tip" role="status" hidden></div>
+      <figcaption class="net-legend">
+        <span><i class="dot dot--ego"></i>{{ page.ego }}</span>
+        <span><i class="dot"></i>Co-author</span>
+        <span><i class="dot dot--member"></i>Lab member</span>
+        <span>Closer, bigger, thicker line = more papers together · grey lines join co-authors who also published together</span>
+      </figcaption>
+    </figure>
+    <div class="coauthor-side">
+      <h3>Papers together</h3>
+      <ol class="coauthor-list" id="coauthor-list"></ol>
+      <button class="btn btn--small" type="button" id="coauthor-more" aria-expanded="false" hidden></button>
+      <p class="coauthor-hint">Click a person to list their papers with {{ page.ego | split: " " | first }}.</p>
+    </div>
+  </div>
+</section>
+<script type="application/json" id="coauthor-aliases">{{ site.data.coauthor_aliases | jsonify }}</script>
+
 <div class="toolbar">
   <label class="search">
     <span class="visually-hidden">Search publications</span>
@@ -33,6 +61,7 @@ scripts:
 
 {% assign members = "" %}
 {% for group in site.data.people.groups %}{% for m in group.members %}{% assign members = members | append: m.name | append: "|" %}{% endfor %}{% endfor %}
+<p class="coauthor-status" id="coauthor-status" aria-live="polite" hidden></p>
 <div id="pub-list" data-members="{{ members | escape }}">
 {% assign by_year = pubs | group_by: "year" | sort: "name" | reverse %}
 {% for year in by_year %}

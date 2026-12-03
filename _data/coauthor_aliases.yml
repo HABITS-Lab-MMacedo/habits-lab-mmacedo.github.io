@@ -1,0 +1,14 @@
+# ------------------------------------------------------------------
+# CO-AUTHOR NAME ALIASES  (used by the co-author network on /publications/)
+#
+# Databases sometimes spell the same person in different ways. Map each
+# variant (left) to the one name it should be counted under (right).
+# Names must match the author lists exactly, accents included.
+# ------------------------------------------------------------------
+"Ronaldo Menezes": "Ronaldo Parente de Menezes"
+"Anuhandra Gokhale": "Anu A. Gokhale"
+"Anuradha Gokhale": "Anu A. Gokhale"
+"Rodrigo Cesar Lira da Silva": "Rodrigo Cesar Lira"
+"Fernando Buarque de Lima Neto": "Fernando Buarque de Lima-Neto"
+"Ana M. Jaramillo": "Ana Maria Jaramillo"
+"Pedro M. Santos": "Pedro Mendonça dos Santos"
