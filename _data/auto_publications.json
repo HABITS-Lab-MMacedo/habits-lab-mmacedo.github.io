@@ -1,7 +1,7 @@
 {
  "source": "OpenAlex",
  "profile": "https://openalex.org/A5009239429",
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "items": [
   {
    "title": "Digital Echoes of Inequality in the Sentiment of American Cities: tract-level sentiment data and analysis code",
@@ -64,7 +64,7 @@
    "year": 2026,
    "type": "journal",
    "url": "https://doi.org/10.1007/s10489-025-06988-z",
-   "citations": 17
+   "citations": 18
   },
   {
    "title": "A Simplified Fish School Search Algorithm for Continuous Single-Objective Optimization",
@@ -74,6 +74,15 @@
    "type": "journal",
    "url": "https://doi.org/10.3390/computation13050102",
    "citations": 2
+  },
+  {
+   "title": "Systematic comparison of gender inequality in scientific rankings across disciplines",
+   "authors": "Ana Maria Jaramillo, Mariana Macedo, Melanie Oyarzún, Marcos Oliveira, Fariba Karimi, Ronaldo Parente de Menezes",
+   "venue": "arXiv",
+   "year": 2025,
+   "type": "preprint",
+   "url": "https://doi.org/10.48550/arxiv.2501.13061",
+   "citations": 22
   },
   {
    "title": "Exploring Social Dynamics in a Reinforcement Learning-based Metaheuristic: A study using Improvement Frequency and Population Turnover",
@@ -163,7 +172,7 @@
    "year": 2023,
    "type": "journal",
    "url": "https://doi.org/10.1109/access.2023.3322691",
-   "citations": 10
+   "citations": 11
   },
   {
    "title": "Boolean Binary Grey Wolf Optimizer",
@@ -181,7 +190,7 @@
    "year": 2022,
    "type": "journal",
    "url": "https://doi.org/10.1371/journal.pone.0260874",
-   "citations": 57
+   "citations": 59
   },
   {
    "title": "Fish School Search",
@@ -244,7 +253,7 @@
    "year": 2020,
    "type": "journal",
    "url": "https://doi.org/10.1007/s41109-020-00260-8",
-   "citations": 35
+   "citations": 36
   },
   {
    "title": "Simplified binary cat swarm optimization",
