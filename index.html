@@ -5,14 +5,17 @@ slug: home
 ---
 <section class="hero">
   <div class="wrap hero-inner">
-    <p class="kicker">{{ site.institution.name }} · Bremen</p>
-    <h1 class="hero-title">Understanding <em>habits</em> of humans and machines.</h1>
-    <p class="lede">{{ site.description }}</p>
-    <div class="hero-actions">
-      <a class="btn btn--primary" href="{{ '/research/' | relative_url }}">Our research</a>
-      <a class="btn" href="{{ '/join/' | relative_url }}">Join the lab</a>
-      <a class="btn" href="{{ '/people/mariana-macedo/' | relative_url }}">Learn more about the PI →</a>
+    <div class="hero-text">
+      <p class="kicker">{{ site.institution.name }} · Bremen</p>
+      <h1 class="hero-title">Understanding <em>habits</em> of humans and machines.</h1>
+      <p class="lede">{{ site.description }}</p>
+      <div class="hero-actions">
+        <a class="btn btn--primary" href="{{ '/research/' | relative_url }}">Our research</a>
+        <a class="btn" href="{{ '/join/' | relative_url }}">Join the lab</a>
+        <a class="btn" href="{{ '/people/mariana-macedo/' | relative_url }}">Learn more about the PI →</a>
+      </div>
     </div>
+    <img class="hero-logo" src="{{ '/assets/img/Habits-network-animated-finale.svg' | relative_url }}" alt="HABITS Lab logo: a network of humans and AI that comes together into the Habits, Human + AI logo" width="1713" height="918">
   </div>
 </section>
 
