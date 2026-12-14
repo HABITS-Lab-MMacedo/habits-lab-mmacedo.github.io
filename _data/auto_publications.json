@@ -1,7 +1,7 @@
 {
  "source": "OpenAlex",
  "profile": "https://openalex.org/A5009239429",
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "items": [
   {
    "title": "Digital Echoes of Inequality in the Sentiment of American Cities: tract-level sentiment data and analysis code",
@@ -82,7 +82,7 @@
    "year": 2025,
    "type": "preprint",
    "url": "https://doi.org/10.48550/arxiv.2501.13061",
-   "citations": 22
+   "citations": 23
   },
   {
    "title": "Exploring Social Dynamics in a Reinforcement Learning-based Metaheuristic: A study using Improvement Frequency and Population Turnover",
@@ -163,7 +163,7 @@
    "year": 2023,
    "type": "conference",
    "url": "https://doi.org/10.1007/978-3-031-28276-8_11",
-   "citations": 5
+   "citations": 6
   },
   {
    "title": "Bio-Inspired Multi-Objective Algorithms Applied on the Optimization of the AODV’s Routing Recovery Mechanism",
@@ -190,7 +190,7 @@
    "year": 2022,
    "type": "journal",
    "url": "https://doi.org/10.1371/journal.pone.0260874",
-   "citations": 59
+   "citations": 62
   },
   {
    "title": "Fish School Search",
@@ -253,7 +253,7 @@
    "year": 2020,
    "type": "journal",
    "url": "https://doi.org/10.1007/s41109-020-00260-8",
-   "citations": 36
+   "citations": 37
   },
   {
    "title": "Simplified binary cat swarm optimization",
@@ -316,7 +316,7 @@
    "year": 2019,
    "type": "journal",
    "url": "https://doi.org/10.1016/j.engappai.2019.04.007",
-   "citations": 89
+   "citations": 90
   },
   {
    "title": "A novel binary artificial bee colony algorithm",
@@ -334,7 +334,7 @@
    "year": 2018,
    "type": "conference",
    "url": "https://doi.org/10.1109/la-cci.2018.8625226",
-   "citations": 17
+   "citations": 16
   },
   {
    "title": "Hyper-Heuristics Using Genetic Programming to Time Series Forecasting",
@@ -388,7 +388,7 @@
    "year": 2017,
    "type": "conference",
    "url": "https://doi.org/10.1109/la-cci.2017.8285712",
-   "citations": 17
+   "citations": 18
   },
   {
    "title": "Application of PSO-based clustering algorithms on educational databases",
