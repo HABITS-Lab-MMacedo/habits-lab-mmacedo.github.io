@@ -1,7 +1,7 @@
 {
  "source": "OpenAlex",
  "profile": "https://openalex.org/A5009239429",
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "items": [
   {
    "title": "Digital Echoes of Inequality in the Sentiment of American Cities: tract-level sentiment data and analysis code",
@@ -32,7 +32,7 @@
   },
   {
    "title": "The hierarchical organization of urban social overlap: How shared social spaces diverge from physical mobility",
-   "authors": "Bibandhan Poudyal, Mariana Macedo, Ronaldo Menezes, Gourab Ghoshal",
+   "authors": "Bibandhan Poudyal, Mariana Macedo, Ronaldo Parente de Menezes, Gourab Ghoshal",
    "venue": "arXiv",
    "year": 2026,
    "type": "preprint",
@@ -47,6 +47,15 @@
    "type": "journal",
    "url": "https://doi.org/10.1038/s44260-026-00089-9",
    "citations": 2
+  },
+  {
+   "title": "Vector fields as a framework for modelling the mobility of commodities",
+   "authors": "Sima Farokhnejad, Angélica Sousa da Mata, Mariana Macedo, Ronaldo Parente de Menezes",
+   "venue": "PLoS ONE",
+   "year": 2026,
+   "type": "journal",
+   "url": "https://doi.org/10.1371/journal.pone.0340109",
+   "citations": 1
   },
   {
    "title": "A Multidimensional Analysis of Swarm Dynamics in a Reinforcement Learning-Based Metaheuristic",
@@ -91,6 +100,15 @@
    "year": 2024,
    "type": "conference",
    "url": "https://doi.org/10.1109/la-cci62337.2024.10814774",
+   "citations": 2
+  },
+  {
+   "title": "Social Interactions Matter: Is Grey Wolf Optimizer a Particle Swarm Optimization Variation?",
+   "authors": "Rodrigo Cesar Lira, Mariana Macedo, Hugo Valadares Siqueira, Ronaldo Parente de Menezes, Carmelo J. A. Bastos-Filho",
+   "venue": "Springer proceedings in complexity",
+   "year": 2024,
+   "type": "conference",
+   "url": "https://doi.org/10.1007/978-3-031-57515-0_8",
    "citations": 2
   },
   {
@@ -208,7 +226,7 @@
    "year": 2021,
    "type": "conference",
    "url": "https://doi.org/10.1145/3449639.3459327",
-   "citations": 4
+   "citations": 5
   },
   {
    "title": "Breast cancer diagnosis using thermal image analysis: A data-driven approach based on swarm intelligence and supervised learning for optimized feature selection",
