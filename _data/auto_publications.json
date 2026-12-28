@@ -1,7 +1,7 @@
 {
  "source": "OpenAlex",
  "profile": "https://openalex.org/A5009239429",
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "items": [
   {
    "title": "Digital Echoes of Inequality in the Sentiment of American Cities: tract-level sentiment data and analysis code",
@@ -60,7 +60,7 @@
   {
    "title": "A Multidimensional Analysis of Swarm Dynamics in a Reinforcement Learning-Based Metaheuristic",
    "authors": "Rodrigo Cesar Lira, Mariana Macedo, Hugo Valadares Siqueira, Carmelo J. A. Bastos-Filho",
-   "venue": "Lecture notes in computer science",
+   "venue": "Lecture Notes in Computer Science",
    "year": 2026,
    "type": "conference",
    "url": "https://doi.org/10.1007/978-3-032-15987-8_4",
@@ -105,7 +105,7 @@
   {
    "title": "Social Interactions Matter: Is Grey Wolf Optimizer a Particle Swarm Optimization Variation?",
    "authors": "Rodrigo Cesar Lira, Mariana Macedo, Hugo Valadares Siqueira, Ronaldo Parente de Menezes, Carmelo J. A. Bastos-Filho",
-   "venue": "Springer proceedings in complexity",
+   "venue": "Springer Proceedings in Complexity",
    "year": 2024,
    "type": "conference",
    "url": "https://doi.org/10.1007/978-3-031-57515-0_8",
@@ -123,7 +123,7 @@
   {
    "title": "Complex Networks XV: Proceedings of the 15th Conference on Complex Networks, CompleNet 2024",
    "authors": "Federico Botta, Mariana Macedo, Hugo Barbosa, Ronaldo Parente de Menezes",
-   "venue": "Springer proceedings in complexity",
+   "venue": "Springer Proceedings in Complexity",
    "year": 2024,
    "type": "conference",
    "url": "https://doi.org/10.1007/978-3-031-57515-0",
@@ -150,7 +150,7 @@
   {
    "title": "Applying Reinforcement Learning for Multiple Functions in Swarm Intelligence",
    "authors": "André A. V. Escorel Ribeiro, Rodrigo Cesar Lira, Mariana Macedo, Hugo Valadares Siqueira, Carmelo J. A. Bastos-Filho",
-   "venue": "Lecture notes in computer science",
+   "venue": "Lecture Notes in Computer Science",
    "year": 2023,
    "type": "conference",
    "url": "https://doi.org/10.1007/978-3-031-45389-2_14",
@@ -166,9 +166,18 @@
    "citations": 3
   },
   {
+   "title": "Measuring and Controlling Divisiveness in Rank Aggregation",
+   "authors": "Rachael Colley, Umberto Grandi, César A. Hidalgo, Mariana Macedo, Carlos Navarrete",
+   "venue": "International Joint Conference on Artificial Intelligence",
+   "year": 2023,
+   "type": "conference",
+   "url": "https://doi.org/10.24963/ijcai.2023/291",
+   "citations": 17
+  },
+  {
    "title": "Integrating Reinforcement Learning and Optimization Task: Evaluating an Agent to Dynamically Select PSO Communication Topology",
    "authors": "Rodrigo Cesar Lira, Mariana Macedo, Hugo Valadares Siqueira, Carmelo J. A. Bastos-Filho",
-   "venue": "Lecture notes in computer science",
+   "venue": "Lecture Notes in Computer Science",
    "year": 2023,
    "type": "conference",
    "url": "https://doi.org/10.1007/978-3-031-36625-3_4",
@@ -177,7 +186,7 @@
   {
    "title": "Academic Mobility as a Driver of Productivity: A Gender-centric Approach",
    "authors": "Mariana Macedo, Ana Maria Jaramillo, Ronaldo Parente de Menezes",
-   "venue": "Springer proceedings in complexity",
+   "venue": "Springer Proceedings in Complexity",
    "year": 2023,
    "type": "conference",
    "url": "https://doi.org/10.1007/978-3-031-28276-8_11",
@@ -285,7 +294,7 @@
   {
    "title": "Gender Patterns of Human Mobility in Colombia: Reexamining Ravenstein’s Laws of Migration",
    "authors": "Mariana Macedo, Laura Lotero, Alessio Cardillo, Hugo Barbosa, Ronaldo Parente de Menezes",
-   "venue": "Springer proceedings in complexity",
+   "venue": "Springer Proceedings in Complexity",
    "year": 2020,
    "type": "conference",
    "url": "https://doi.org/10.1007/978-3-030-40943-2_23",
@@ -294,7 +303,7 @@
   {
    "title": "Modelling the Social Interactions in Ant Colony Optimization",
    "authors": "Nishant Gurrapadi, Lydia Taw, Mariana Macedo, Marcos Oliveira, Diego Pinheiro, Carmelo J. A. Bastos-Filho, Ronaldo Parente de Menezes",
-   "venue": "Lecture notes in computer science",
+   "venue": "Lecture Notes in Computer Science",
    "year": 2019,
    "type": "conference",
    "url": "https://doi.org/10.1007/978-3-030-33617-2_23",
